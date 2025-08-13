@@ -1,2 +1,3 @@
 # Campus-Compass-
-Student campus guide
+Student campus guide map
+
